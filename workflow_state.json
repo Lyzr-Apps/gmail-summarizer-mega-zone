@@ -1,0 +1,48 @@
+{
+  "workflow_created": true,
+  "agents": [
+    {
+      "agent_id": "6966a1071f8ceefab6313314",
+      "name": "Email Summary Agent",
+      "type": "Single",
+      "status": "created",
+      "schema_saved": true,
+      "node_id": "email_summary_agent"
+    }
+  ],
+  "workflow": {
+    "nodes": [
+      {
+        "id": "input_node",
+        "type": "Input",
+        "label": "Generate Summary Request",
+        "nodeCategory": "input"
+      },
+      {
+        "id": "email_summary_agent",
+        "type": "Agent",
+        "label": "Email Summary Agent",
+        "nodeCategory": "agent",
+        "agent_id": "6966a1071f8ceefab6313314"
+      },
+      {
+        "id": "output_node",
+        "type": "Output",
+        "label": "Topic-Based Email Summary",
+        "nodeCategory": "end"
+      }
+    ],
+    "edges": [
+      {
+        "source": "input_node",
+        "target": "email_summary_agent"
+      },
+      {
+        "source": "email_summary_agent",
+        "target": "output_node"
+      }
+    ]
+  },
+  "total_agents": 1,
+  "completed": true
+}

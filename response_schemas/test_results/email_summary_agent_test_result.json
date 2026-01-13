@@ -1,0 +1,22 @@
+{
+  "agent_name": "Email Summary Agent",
+  "agent_id": "6966a1071f8ceefab6313314",
+  "test_message": "Please summarize my emails from the last 24 hours",
+  "expected_purpose": "analyzer",
+  "timestamp": "2026-01-13T19:46:54.200185",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "error",
+    "result": {
+      "topics": [],
+      "lastUpdated": "",
+      "totalEmails": 0
+    },
+    "metadata": {
+      "agent_name": "Email Summary Agent",
+      "timestamp": "2024-06-09T19:53:12Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"error\",\n  \"result\": {\n    \"topics\": [],\n    \"lastUpdated\": \"\",\n    \"totalEmails\": 0\n  },\n  \"metadata\": {\n    \"agent_name\": \"Email Summary Agent\",\n    \"timestamp\": \"2024-06-09T19:53:12Z\"\n  }\n}"
+}

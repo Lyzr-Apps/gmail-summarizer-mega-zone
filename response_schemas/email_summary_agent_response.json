@@ -1,0 +1,48 @@
+{
+  "agent_name": "Email Summary Agent",
+  "agent_id": "6966a1071f8ceefab6313314",
+  "agent_purpose": "parser",
+  "description": "Parses and summarizes emails from Gmail, organizing them by topics with sender information and timestamps",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "topics": [
+        "any"
+      ],
+      "lastUpdated": "string",
+      "totalEmails": "number"
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "error",
+    "result": {
+      "topics": [],
+      "lastUpdated": "",
+      "totalEmails": 0
+    },
+    "metadata": {
+      "agent_name": "Email Summary Agent",
+      "timestamp": "2024-06-09T19:53:12Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-01-13T19:46:54.200772",
+  "test_message_used": "Parse this sample text for testing",
+  "actual_test_response": {
+    "status": "error",
+    "result": {
+      "topics": [],
+      "lastUpdated": "",
+      "totalEmails": 0
+    },
+    "metadata": {
+      "agent_name": "Email Summary Agent",
+      "timestamp": "2024-06-09T19:53:12Z"
+    }
+  },
+  "test_passed": true
+}
